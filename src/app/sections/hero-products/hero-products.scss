@@ -79,6 +79,26 @@
     max-width: 480px;
   }
 
+  &__registry {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    background: var(--white);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-left: 3px solid var(--red);
+    border-radius: 10px;
+    padding: 12px 16px;
+    max-width: 480px;
+
+    svg {
+      color: var(--red);
+      flex-shrink: 0;
+    }
+  }
+
   &__btns {
     display: flex;
     gap: 12px;

@@ -36,10 +36,5 @@ export class CompanyContactsPage {
       value: 'Пн–Пт: 9:00–17:00',
       href: null,
     },
-    {
-      label: 'Менеджер',
-      value: 'Евгений Котков',
-      href: null,
-    },
   ];
 }

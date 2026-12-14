@@ -1,9 +1,10 @@
 {
   "name": "albakore-site",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "scripts": {
     "ng": "ng",
     "start": "ng serve --host 127.0.0.1",
+    "dev": "ng serve --host 127.0.0.1",
     "build": "ng build && node scripts/generate-sitemap.mjs",
     "deploy": "npm run build && node scripts/deploy.mjs",
     "watch": "ng build --watch --configuration development",

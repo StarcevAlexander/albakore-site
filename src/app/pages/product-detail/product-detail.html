@@ -39,10 +39,34 @@
 
         <div class="product-detail__info">
           <span class="section-label">Модельный ряд</span>
+          @if (boat.badge) {
+            <span class="product-detail__badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17l-6.1 3.6 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/>
+              </svg>
+              {{ boat.badge }}
+            </span>
+          }
+          @if (boat.type) {
+            <span class="product-detail__type">{{ boat.type }}</span>
+          }
           <h1 class="product-detail__title">{{ boat.name }}</h1>
 
           @if (boat.description) {
             <p class="product-detail__desc">{{ boat.description }}</p>
+          }
+
+          @if (boat.intro) {
+            <p class="product-detail__intro">{{ boat.intro }}</p>
+          }
+
+          @if (boat.registryNote) {
+            <p class="product-detail__registry">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              {{ boat.registryNote }}
+            </p>
           }
 
           <ul class="product-detail__specs">
@@ -57,6 +81,21 @@
           <div class="product-detail__actions">
             <a routerLink="/company-contacts" class="btn btn--primary"><span>Узнать стоимость</span></a>
             <a routerLink="/contacts" class="btn btn--secondary"><span>Задать вопрос</span></a>
+          </div>
+
+          <div class="product-detail__links">
+            <a routerLink="/catalog">
+              В каталог
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a routerLink="/dealers">
+              Где купить
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
           </div>
         </div>
       </div>

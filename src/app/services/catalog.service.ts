@@ -11,6 +11,10 @@ export interface BoatModel {
   material: string;
   description?: string;
   specs?: { label: string; value: string }[];
+  badge?: string;
+  type?: string;
+  intro?: string;
+  registryNote?: string;
 }
 
 @Injectable({ providedIn: 'root' })
